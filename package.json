@@ -1,0 +1,52 @@
+{
+  "author": "",
+  "name": "centered-json-value",
+  "version": "1.0.0",
+  "platform": "pi",
+  "info-beamer": {
+    "root": ".",
+    "stable": true
+  },
+  "assets": {
+    "data.json": {
+      "title": "Data JSON",
+      "description": "JSON file with a single key 'value'",
+      "type": "asset",
+      "required": false,
+      "filename": "data.json"
+    },
+    "font.ttf": {
+      "title": "Font",
+      "description": "TTF/OTF font used to render the value",
+      "type": "asset",
+      "required": true,
+      "filename": "font.ttf"
+    },
+    "font_size": {
+      "title": "Font size",
+      "description": "Pixel size for the centered value",
+      "type": "number",
+      "default": 160,
+      "min": 20,
+      "max": 400
+    },
+    "foreground": {
+      "title": "Text color",
+      "description": "RGBA for text color",
+      "type": "color",
+      "default": [255, 255, 255, 255]
+    },
+    "background": {
+      "title": "Background color",
+      "description": "RGBA for background",
+      "type": "color",
+      "default": [0, 0, 0, 255]
+    },
+    "key": {
+      "title": "JSON key",
+      "description": "Key to read from data.json",
+      "type": "string",
+      "default": "value"
+    }
+  }
+}
